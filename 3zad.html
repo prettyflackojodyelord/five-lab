@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оплата картой</title>
+    <style>
+        /* Общие стили страницы */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Контейнер формы */
+        .payment-form {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            box-sizing: border-box;
+        }
+
+        /* Заголовок */
+        .payment-form h2 {
+            margin-top: 0;
+            margin-bottom: 25px;
+            color: #333;
+            font-size: 22px;
+            text-align: center;
+        }
+
+        /* Группа полей */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        /* Контейнер для полей в один ряд */
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .form-row .form-group {
+            flex: 1;
+            margin-bottom: 0;
+        }
+
+        /* Подписи */
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Поля ввода */
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+            color: #333;
+            box-sizing: border-box;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            font-family: monospace;
+        }
+
+        input::placeholder {
+            color: #aaa;
+        }
+
+        /* Состояние фокуса */
+        input:focus {
+            outline: none;
+            border-color: #4a90e2;
+            box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+        }
+
+        /* Кнопка отправки */
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #357abd;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="payment-form">
+        <h2>Детали оплаты</h2>
+        <form action="#" method="POST">
+            
+            <!-- Номер карты -->
+            <div class="form-group">
+                <label for="cardNumber">Номер кредитной карты</label>
+                <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19" inputmode="numeric" required>
+            </div>
+
+            <!-- Имя владельца -->
+            <div class="form-group">
+                <label for="cardName">Имя владельца</label>
+                <input type="text" id="cardName" placeholder="IVAN IVANOV" required style="text-transform: uppercase;">
+            </div>
+
+            <!-- Строка для Даты и CVV -->
+            <div class="form-row">
+                <!-- Срок действия -->
+                <div class="form-group">
+                    <label for="expiryDate">Срок действия</label>
+                    <input type="text" id="expiryDate" placeholder="ММ/ГГ" maxlength="5" required>
+                </div>
+
+                <!-- CVV код -->
+                <div class="form-group">
+                    <label for="cvv">CVV / CVN</label>
+                    <input type="password" id="cvv" placeholder="•••" maxlength="4" inputmode="numeric" required>
+                </div>
+            </div>
+
+            <!-- Кнопка оплаты -->
+            <button type="submit" class="submit-btn">Оплатить</button>
+            
+        </form>
+    </div>
+
+</body>
+</html>

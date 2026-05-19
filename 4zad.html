@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тарифные планы</title>
+    <style>
+        /* Сброс стилей */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Контейнер тарифных планов */
+        .pricing-table {
+            display: flex;
+            gap: 15px;
+            padding: 50px;
+        }
+
+        /* Базовые стили карточки */
+        .card {
+            background-color: #ffffff;
+            width: 210px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            padding-top: 25px;
+            padding-bottom: 25px;
+            position: relative;
+            z-index: 1;
+            /* Анимация увеличения (1 секунда) */
+            transition: transform 1s ease, box-shadow 1s ease;
+        }
+
+        /* Эффект наведения (Hover) */
+        .card:hover {
+            transform: scale(1.15);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            z-index: 10;
+        }
+
+        /* Внутренние элементы карточки */
+        .card h3 {
+            font-size: 14px;
+            font-weight: 900;
+            color: #111;
+            margin-bottom: 15px;
+        }
+
+        .divider {
+            height: 3px;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 48px;
+            font-weight: bold;
+            color: #000;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+
+        .period {
+            font-size: 14px;
+            font-weight: bold;
+            color: #d0d0d0;
+            margin-bottom: 25px;
+        }
+
+        .features {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .features li {
+            font-size: 11px;
+            font-weight: bold;
+            color: #111;
+            margin-bottom: 12px;
+        }
+
+        .btn {
+            border: none;
+            color: #fff;
+            padding: 10px 35px;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Цветовые схемы тарифов */
+        .enterprise .divider { background-color: #be2e58; }
+        .enterprise .btn { background-color: #be2e58; }
+
+        .professional .divider { background-color: #df9e30; }
+        .professional .btn { background-color: #df9e30; }
+
+        .standard .divider { background-color: #316d8e; }
+        .standard .btn { background-color: #316d8e; }
+
+        .basic .divider { background-color: #6cbc41; }
+        .basic .btn { background-color: #6cbc41; }
+    </style>
+</head>
+<body>
+
+    <div class="pricing-table">
+        
+        <!-- ENTERPRISE -->
+        <div class="card enterprise">
+            <h3>ENTERPRISE</h3>
+            <div class="divider"></div>
+            <div class="price">$69</div>
+            <div class="period">per month</div>
+            <ul class="features">
+                <li>10GB disk space</li>
+                <li>100GB monthly bandwidth</li>
+                <li>20 email accounts</li>
+                <li>Unlimited subdomens</li>
+            </ul>
+            <button class="btn">BUY</button>
+        </div>
+
+        <!-- PROFESSIONAL -->
+        <div class="card professional">
+            <h3>PROFESSIONAL</h3>
+            <div class="divider"></div>
+            <div class="price">$29</div>
+            <div class="period">per month</div>
+            <ul class="features">
+                <li>5GB disk space</li>
+                <li>60GB monthly bandwidth</li>
+                <li>10 email accounts</li>
+                <li>Unlimited subdomens</li>
+            </ul>
+            <button class="btn">BUY</button>
+        </div>
+
+        <!-- STANDARD -->
+        <div class="card standard">
+            <h3>STANDARD</h3>
+            <div class="divider"></div>
+            <div class="price">$19</div>
+            <div class="period">per month</div>
+            <ul class="features">
+                <li>3GB disk space</li>
+                <li>30GB monthly bandwidth</li>
+                <li>5 email accounts</li>
+                <li>Unlimited subdomens</li>
+            </ul>
+            <button class="btn">BUY</button>
+        </div>
+
+        <!-- BASIC -->
+        <div class="card basic">
+            <h3>BASIC</h3>
+            <div class="divider"></div>
+            <div class="price">$9</div>
+            <div class="period">per month</div>
+            <ul class="features">
+                <li>1GB disk space</li>
+                <li>10GB monthly bandwidth</li>
+                <li>2 email accounts</li>
+                <li>Unlimited subdomens</li>
+            </ul>
+            <button class="btn">BUY</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
